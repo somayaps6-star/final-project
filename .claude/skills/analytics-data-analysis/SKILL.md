@@ -17,7 +17,7 @@ Guidelines for data analysis, visualization, and Jupyter-based workflows using p
 3. **Explore relationships** — Use `.groupby()`, `.corr()`, and cross-tabulations to identify patterns
 4. **Visualize findings** — Create targeted plots with matplotlib/seaborn; label axes, add titles, use colorblind-friendly palettes
 5. **Validate results** — Run statistical tests, report confidence intervals, verify assumptions
-6. **Document and share** — Structure notebook with markdown sections, clear outputs before sharing, pin dependencies
+6. **Document and share** — Structure notebooks with markdown sections, clear outputs before sharing, pin dependencies
 
 ## Key Principles
 
@@ -52,7 +52,7 @@ summary = df.groupby("category")["revenue"].agg(["mean", "median", "std"])
 # Visualize
 fig, ax = plt.subplots(figsize=(10, 6))
 sns.boxplot(data=df, x="category", y="revenue", palette="colorblind", ax=ax)
-ax.set_title("Revenue Distribution")
+ax.set_title("Revenue Distribution by Category")
 ax.set_ylabel("Revenue ($)")
 plt.tight_layout()
 plt.savefig("revenue_by_category.png", dpi=150)
@@ -113,7 +113,7 @@ plt.show()
 
 ### Execution and Reproducibility
 - Maintain meaningful cell execution order
-- Clear outputs before sharing notebooks
+- Clear outputs before sharing
 - Use environment files (requirements.txt) for dependencies
 - Document data sources and access methods
 - Include date/version information

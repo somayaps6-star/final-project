@@ -154,7 +154,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### Email Marketing
 
 | Metric | Definition | Benchmark Range | What It Tells You |
-|---|---|---|---|
+|--------|-----------|----------------|-------------------|
 | Delivery rate | Emails delivered / emails sent | 95-99% | List health and sender reputation |
 | Open rate | Unique opens / emails delivered | 15-30% | Subject line and sender effectiveness |
 | Click-through rate (CTR) | Unique clicks / emails delivered | 2-5% | Content relevance and CTA effectiveness |
@@ -168,7 +168,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### Social Media
 
 | Metric | Definition | What It Tells You |
-|---|---|---|
+|--------|-----------|-------------------|
 | Impressions | Number of times content was displayed | Content distribution and reach |
 | Reach | Number of unique users who saw content | Audience breadth |
 | Engagement rate | (Likes + comments + shares) / reach | Content resonance |
@@ -182,7 +182,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### Paid Advertising (Search and Social)
 
 | Metric | Definition | What It Tells You |
-|---|---|---|
+|--------|-----------|-------------------|
 | Impressions | Times ad was shown | Budget utilization and targeting breadth |
 | Click-through rate (CTR) | Clicks / impressions | Ad creative and targeting relevance |
 | Cost per click (CPC) | Total spend / clicks | Cost efficiency of traffic generation |
@@ -197,7 +197,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### SEO / Organic Search
 
 | Metric | Definition | What It Tells You |
-|---|---|---|
+|--------|-----------|-------------------|
 | Organic sessions | Visits from organic search | SEO effectiveness and content reach |
 | Keyword rankings | Position for target keywords | Search visibility |
 | Organic CTR | Clicks / impressions in search results | Title and meta description effectiveness |
@@ -211,7 +211,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### Content Marketing
 
 | Metric | Definition | What It Tells You |
-|---|---|---|
+|--------|-----------|-------------------|
 | Pageviews | Total views of content pages | Content reach and distribution |
 | Unique visitors | Distinct users viewing content | Audience size |
 | Average time on page | Time spent on content pages | Content engagement and depth |
@@ -225,7 +225,7 @@ Prioritize recommendations in a 2x2 matrix format:
 ### Overall Marketing / Pipeline
 
 | Metric | Definition | What It Tells You |
-|---|---|---|
+|--------|-----------|-------------------|
 | Marketing qualified leads (MQLs) | Leads meeting marketing qualification criteria | Top-of-funnel effectiveness |
 | Sales qualified leads (SQLs) | MQLs accepted by sales | Lead quality |
 | MQL to SQL conversion rate | SQLs / MQLs | Marketing-sales alignment and lead quality |
