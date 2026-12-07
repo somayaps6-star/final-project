@@ -186,7 +186,7 @@ Prioritize recommendations in a 2x2 matrix format:
 | Impressions | Times ad was shown | Budget utilization and targeting breadth |
 | Click-through rate (CTR) | Clicks / impressions | Ad creative and targeting relevance |
 | Cost per click (CPC) | Total spend / clicks | Cost efficiency of traffic generation |
-| Cost per mille (CPM) | Total spend / 1,000 impressions | Awareness cost efficiency |
+| Cost per mille (CPM) | Cost per 1,000 impressions | Awareness cost efficiency |
 | Conversion rate | Conversions / clicks | Landing page and offer effectiveness |
 | Cost per acquisition (CPA) | Total spend / conversions | Full-funnel cost efficiency |
 | Return on ad spend (ROAS) | Revenue / ad spend | Revenue generation efficiency |
